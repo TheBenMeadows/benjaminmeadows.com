@@ -98,8 +98,8 @@ function personLd() {
 }
 
 // One node per publication that has an `ldType`; its link must be the DOI.
-// Google's Dataset markup requires a description of 50 to 5000 characters and
-// names the maker `creator`, where an article uses `author`.
+// Google's Dataset markup requires a description of 50 to 5000 characters and a
+// license URL, and names the maker `creator`, where an article uses `author`.
 function worksLd() {
     return site.publications
         .filter((p) => p.ldType)
@@ -109,6 +109,9 @@ function worksLd() {
             if (dataset && !(p.description?.length >= 50 && p.description.length <= 5000)) {
                 throw new Error(`publication ${p.id} is a Dataset and needs a description of 50 to 5000 characters`);
             }
+            if (dataset && !p.license?.startsWith("https://")) {
+                throw new Error(`publication ${p.id} is a Dataset and needs a license URL`);
+            }
             return {
                 "@type": p.ldType,
                 "@id": `${ORIGIN}/#${p.id}`,
@@ -117,6 +120,7 @@ function worksLd() {
                 url: p.link,
                 identifier: { "@type": "PropertyValue", propertyID: "DOI", value: p.link.slice("https://doi.org/".length) },
                 datePublished: p.published,
+                ...(p.license ? { license: p.license } : {}),
                 [dataset ? "creator" : "author"]: { "@id": `${ORIGIN}/#person` },
             };
         });
