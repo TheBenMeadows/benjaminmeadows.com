@@ -1,6 +1,6 @@
 {
   "_comment": "Site copy. Every item lists the fact ids it rests on in `facts`. Ids point into a private fact base; `linkedin:<section>` means the text is already live on the public LinkedIn profile. scripts/check-visibility.py fails when an id is unknown or not public.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "origin": "https://benjaminmeadows.com",
   "person": {
     "name": "Benjamin Meadows",
@@ -845,16 +845,20 @@
     "items": [
       {
         "id": "res-brouwer",
-        "title": "Twenty-three new lower bounds in Andries Brouwer's tables of bounds for error-correcting codes",
+        "title": "Thirty-two new lower bounds in Andries Brouwer's tables of bounds for error-correcting codes",
         "kind": "Table results",
         "date": "2026-11",
-        "text": "Each bound is credited to me by name: seven on the tables of ternary, quaternary, 5-ary and mixed codes and sixteen on the table of constant-weight binary codes. One is a ternary code of length 15 and minimum distance 10 with 31 words; the table's previous bound was 27, from a 1995 code. On the constant-weight table, 45 binary words of length 30 and weight 9, any two differing in at least 12 places, replace the 44 the table had. The constant-weight codes came from Christopher Rosin's bit-swap tabu search, seeded as in William Echols' paper and started from the best known code for each cell or a neighboring cell's code lengthened or shortened by one coordinate.",
+        "text": "Each bound is credited to me by name: seven on the tables of ternary, quaternary, 5-ary and mixed codes and twenty-five on the table of constant-weight binary codes. One is a ternary code of length 15 and minimum distance 10 with 31 words; the table's previous bound was 27, from a 1995 code. On the constant-weight table, 45 binary words of length 30 and weight 9, any two differing in at least 12 places, replace the 44 the table had. The constant-weight codes came from Christopher Rosin's bit-swap tabu search, seeded as in William Echols' paper and started from the best known code for each cell or a neighboring cell's code lengthened or shortened by one coordinate. The mixed binary/ternary table also shows 40824 for N(3,11,3), up from 40095, from a code I sent; its note still describes the earlier bound, so I do not count it among the thirty-two.",
         "link": "https://aeb.win.tue.nl/codes/ternary-1.html",
         "linkText": "Brouwer's ternary table",
         "more": [
           {
             "linkText": "constant-weight table",
             "link": "https://aeb.win.tue.nl/codes/Andw.html"
+          },
+          {
+            "linkText": "mixed binary/ternary table",
+            "link": "https://aeb.win.tue.nl/codes/23codes.html"
           },
           {
             "linkText": "search code on GitHub",
@@ -905,12 +909,18 @@
       },
       {
         "id": "res-friedman",
-        "title": "Twelve configurations on Erich Friedman's page for the ratio of maximum to minimum distance in 3 dimensions",
+        "title": "Nine configurations on Erich Friedman's page for the ratio of maximum to minimum distance in 3 dimensions",
         "kind": "Table results",
         "date": "2026-11",
-        "text": "Erich Friedman's Packing Center page on minimizing the ratio of maximum to minimum distance in 3 dimensions credits me with twelve sets of n points in space, for n = 36, 38 and 41 to 50. For 41 to 50 they are the page's first entries, and at 36 and 38 they replaced Matt Van Horn's entries with slightly smaller values. I checked each of the twelve in exact rational arithmetic.",
+        "text": "Erich Friedman's Packing Center page on minimizing the ratio of maximum to minimum distance in 3 dimensions credits me with nine sets of n points in space, for n = 36, 38, 43, 44 and 46 to 50. On 2026-11-27 the page listed twelve of mine, its first entries for n = 41 to 50; later entries by Javier Carvajal improved n = 41, 42 and 45. At 36 and 38 mine replaced Matt Van Horn's entries with slightly smaller values. I checked each configuration in exact rational arithmetic.",
         "link": "https://erich-friedman.github.io/packing/maxmin3/",
         "linkText": "Friedman's max/min distance page",
+        "more": [
+          {
+            "linkText": "the page on 2026-11-27, archived",
+            "link": "https://web.archive.org/web/20261128011939/https://erich-friedman.github.io/packing/maxmin3/"
+          }
+        ],
         "facts": [
           "research-friedman-maxmin3"
         ]
