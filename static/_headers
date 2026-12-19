@@ -26,3 +26,7 @@
 
 /favicon.svg
   Cache-Control: public, max-age=604800
+
+# BIMI logo: the default._bimi TXT record points mail receivers here.
+/bimi.svg
+  Cache-Control: public, max-age=86400
