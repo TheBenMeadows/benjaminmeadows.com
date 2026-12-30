@@ -786,8 +786,8 @@
     },
     {
       "id": "pub-packing",
-      "title": "packing-records: candidate improvements to nine record tables for packing, energy and Thomson problems",
-      "description": "Explicit configurations for nine public record tables in packing, energy and Thomson problems: sphere and ball packings, spherical codes, Grassmannian packings, and low-energy point sets on the sphere. Each file is in its table's own format, and a Python checker in the data set recomputes every value with exact rational arithmetic.",
+      "title": "packing-records: candidate improvements to record tables for packing, codes, energy and Thomson problems",
+      "description": "Explicit configurations and codes for twelve public record tables in packing, coding, energy and Thomson problems: sphere and ball packings, spherical codes, Grassmannian and complex line packings, error-correcting codes, and low-energy point sets on the sphere. Each file is in its table's own format, and a Python checker in the data set recomputes every value with exact rational arithmetic.",
       "kind": "Data set",
       "date": "2026-11",
       "link": "https://doi.org/10.5281/zenodo.23906181",
@@ -805,6 +805,10 @@
         {
           "linkText": "code on GitHub",
           "link": "https://github.com/TheBenMeadows/packing-records"
+        },
+        {
+          "linkText": "note on aiXiv",
+          "link": "https://aixiv.online/abs/2612.13237"
         }
       ]
     },
@@ -874,7 +878,7 @@
         "title": "Citations in Henry Cohn's tables of Grassmannian packings and harmonic energies",
         "kind": "Table results",
         "date": "2026-11",
-        "text": "Henry Cohn's tables at MIT cite my packing-records data set on 1,661 of the 3,511 rows of the Grassmannian packings table and on 44 rows of the harmonic energy table.",
+        "text": "In November 2026 Henry Cohn's tables at MIT cited my packing-records data set on 1,661 of the 3,511 rows of the Grassmannian packings table and on 44 rows of the harmonic energy table. The tables keep moving, and other contributors have since improved many of those rows.",
         "link": "https://cohn.mit.edu/grassmannian/",
         "linkText": "Cohn's Grassmannian table",
         "more": [
@@ -893,7 +897,7 @@
         "title": "Citations in Eckard Specht's Packomania tables",
         "kind": "Table results",
         "date": "2026-11",
-        "text": "Eckard Specht's Packomania tables at Otto von Guericke University Magdeburg cite my packing-records data set on 317 rows: 239 packings of equal spheres in a cube and 78 packings of equal balls in a 4-dimensional ball.",
+        "text": "In November 2026 Eckard Specht's Packomania tables at Otto von Guericke University Magdeburg cited my packing-records data set on 317 rows: 239 packings of equal spheres in a cube and 78 packings of equal balls in a 4-dimensional ball. The tables keep moving, and other contributors have since improved many of those rows.",
         "link": "https://packomania.com/scu/scu.html",
         "linkText": "spheres in a cube table",
         "more": [
