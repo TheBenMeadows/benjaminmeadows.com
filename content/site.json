@@ -102,9 +102,9 @@
       "place": "Phoenix, AZ",
       "start": "2022-01",
       "end": "present",
-      "title": "Senior Roof Consultant",
-      "startTitle": "Roof Consultant, Outside Sales",
-      "titleNote": "Senior Roof Consultant 2024 to present; Roof Consultant, Outside Sales 2022 to 2024",
+      "title": "Senior Roofing Consultant",
+      "startTitle": "Roofing Consultant, Outside Sales",
+      "titleNote": "Senior Roofing Consultant 2024 to present; Roofing Consultant, Outside Sales 2022 to 2024",
       "intro": "I sell SUNVEK's most complex commercial work (new construction, design-build, design-assist, reroofs) and custom homes with $4M to $36M home values, with full pricing and scope authority on my own projects.",
       "summary": "Commercial and custom-home roofing sales with full pricing and scope authority on my own projects.",
       "facts": [
@@ -113,7 +113,7 @@
       ],
       "bullets": [
         {
-          "text": "Moved from Texas with no book of business and sold over $1M in the first year. Led SUNVEK's sales team in total sales and close rate in 2025.",
+          "text": "Moved from Texas with no book of business and sold over $1M in the first year. Led SUNVEK's sales team in total sales and close rate in 2025 and 2026.",
           "facts": [
             "svk-start",
             "svk-rank-public"
@@ -671,7 +671,7 @@
     {
       "date": "2024-12",
       "kind": "role",
-      "title": "Senior Roof Consultant",
+      "title": "Senior Roofing Consultant",
       "org": "SUNVEK Roofing",
       "href": "/#sunvek",
       "facts": [
@@ -725,11 +725,18 @@
     "facts": [
       "gib-it",
       "gib-kpi",
+      "squint",
       "linkedin:skills"
     ],
     "items": [
       "Built and led Gibson's in-house software, data, and IT team: applications used daily by field crews, BI dashboards used by every executive, and network security.",
-      "SQL, R, Power BI, Metabase, SAGE 100 ERP, ServiceTitan. Server and network administration for a multi-office company."
+      "SQL, R, Power BI, Metabase, SAGE 100 ERP, ServiceTitan. Server and network administration for a multi-office company.",
+      {
+        "text": "Built Squint, an open-source macOS image optimizer that compresses to a perceptual target: smaller files, no visible difference.",
+        "linkText": "squint.thebenmeadows.com",
+        "link": "https://squint.thebenmeadows.com/",
+        "after": ""
+      }
     ]
   },
   "research": {
