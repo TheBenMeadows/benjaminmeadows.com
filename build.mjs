@@ -303,7 +303,7 @@ ${results.items.map(workEntry(4)).join("\n")}`;
 <section aria-labelledby="h-exp"><h2 id="h-exp">Experience</h2>
 ${site.roles.map(roleHtml).join("\n")}</section>
 <section aria-labelledby="h-tech"><h2 id="h-tech">Technology</h2>
-<ul class="results">${site.technology.items.map((t) => `<li>${esc(t)}</li>`).join("\n")}</ul></section>
+<ul class="results">${site.technology.items.map((t) => `<li>${paraHtml(t).trim()}</li>`).join("\n")}</ul></section>
 <section aria-labelledby="h-pubs"><h2 id="h-pubs">Publications</h2>
 ${profileLine}
 ${pubs}
@@ -493,7 +493,7 @@ function searchDocs() {
         const text = [r.title, r.titleNote, r.place, r.intro, ...r.bullets.map((b) => `${b.lead || ""} ${b.text}`)];
         add(`/#${r.id}`, r.org, "Experience", text.filter(Boolean).join(" "));
     }
-    add("/#h-tech", "Technology", "Resume", site.technology.items.join(" "));
+    add("/#h-tech", "Technology", "Resume", site.technology.items.map(paraText).join(" "));
     add("/#h-pubs", "Research profiles", "Publications", `${site.research.lead} ${site.research.profiles.map((l) => l.linkText).join(", ")}`);
     for (const p of site.publications) add(`/#${p.id}`, p.title, "Publications", [p.kind, p.text, p.linkText].filter(Boolean).join(" "));
     for (const p of site.researchResults.items) add(`/#${p.id}`, p.title, site.researchResults.heading, [p.kind, p.text, p.linkText].filter(Boolean).join(" "));
