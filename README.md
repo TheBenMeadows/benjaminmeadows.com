@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/benjaminmeadows.com/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/benjaminmeadows.com)
+
 # benjaminmeadows.com
 
 Source for [benjaminmeadows.com](https://benjaminmeadows.com), the professional site of Benjamin Meadows: a resume in two formats, the recommendations he has received, and a short page on speaking and side work. His personal site is [thebenmeadows.com](https://thebenmeadows.com).
